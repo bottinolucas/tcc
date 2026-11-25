@@ -11,17 +11,17 @@ No TCC1 foram concluídas a identificação do problema, a definição dos requi
 
 \section{Próximos passos}
 
-Até a entrega do TCC1, em dezembro de 2026, restam duas \textit{sprints}. A primeira (T1, de 16 a 29 de novembro) calcula o desempenho da regra vigente no período SFTP (Tabela~\ref{tab:regra-historico}), responde às perguntas 1 a 3 da análise exploratória, completa a Tabela~\ref{tab:levantamento}, executa a busca estruturada de trabalhos relacionados e integra ao repositório da plataforma o ADR 0001 e a documentação do ciclo de vida. A segunda (T2, de 30 de novembro a 13 de dezembro) incorpora esses resultados ao texto e passa pela revisão dos orientadores.
+O TCC1 termina com duas \textit{sprints}, até a entrega em dezembro de 2026. Da primeira (T1, de 16 a 29 de novembro), já estão neste texto o desempenho da regra vigente no período SFTP (Tabela~\ref{tab:regra-historico}), as respostas às perguntas 1 a 3 da análise exploratória e a Tabela~\ref{tab:levantamento}. Faltam a busca estruturada de trabalhos relacionados e a revisão do ADR 0001 e da documentação do ciclo de vida, seguida da integração dos dois ao repositório da plataforma. A segunda (T2, de 30 de novembro a 13 de dezembro) incorpora esses resultados ao texto e passa pela revisão dos orientadores.
 
 Para o TCC2, estão previstas as seguintes atividades:
 
 \begin{enumerate}
 	\item[A1] Concluir a análise exploratória (perguntas 4 a 7) e fechar as decisões sobre horizonte, capacidade, retomada e usuário do alerta, ou registrar os valores padrão;
-	\item[A2] Aplicar os critérios de aceite às famílias da série legada e calcular a regra vigente no período rotulado completo, no agregado e por subgrupo;
+	\item[A2] Aplicar os critérios de aceite às famílias da série legada e calcular a regra vigente no período rotulado completo, no agregado e por subgrupo, e a linha de base de Kaplan-Meier do Rural;
 	\item[A3] Implementar na camada de transformação o painel e o rótulo de sobrevivência (camada prata) e as features \textit{as of} $t$ (camada ouro), com testes de vazamento e injeção proposital (AV4);
 	\item[A4] Implementar o export de datasets versionados com o DVC, a validação na leitura, o treino das linhas de base e do modelo de risco discreto e o registro dos experimentos no MLflow, com treino de fumaça na integração contínua (AV3);
 	\item[A5] Implementar a regra vigente como segundo escorador (AV8), a promoção com \textit{gate}, o escore mensal e o monitoramento em dois tempos, e executar a reprodução da operação sobre o histórico (AV7);
-	\item[A6] Consolidar a avaliação (AV1, AV2, AV5 e AV6), com o revisor externo;
+	\item[A6] Consolidar a avaliação (AV1, AV2, AV5 e AV6), com o revisor que não é autor;
 	\item[A7] Redigir a monografia final e preparar a defesa.
 \end{enumerate}
 
@@ -41,12 +41,12 @@ O TCC2 ocorre no semestre 2027.1, de 15 de março a 16 de julho de 2027, o que c
 		\textbf{\textit{Sprint}} & \textbf{Período} & \textbf{Meta} & \textbf{Atividades} \\
 		\midrule
 		S1 & 15/03 a 28/03 & Responder às perguntas 4 e 5 da EDA e fechar $h$ e $k$ com o MCID, ou registrar os valores padrão & A1 \\ \addlinespace
-		S2 & 29/03 a 11/04 & Responder às perguntas 6 e 7 da EDA, decidir quais famílias legadas entram no rótulo e calcular a regra vigente por subgrupo & A1, A2 \\ \addlinespace
+		S2 & 29/03 a 11/04 & Responder às perguntas 6 e 7 da EDA, decidir quais famílias legadas entram no rótulo e calcular a regra vigente por subgrupo e a linha de base de Kaplan-Meier do Rural & A1, A2 \\ \addlinespace
 		S3 & 12/04 a 25/04 & Painel e rótulo de sobrevivência na camada prata e features \textit{as of} $t$ na camada ouro, com testes de vazamento (AV4) & A3 \\ \addlinespace
 		S4 & 26/04 a 09/05 & Export versionado, validação na leitura, linhas de base registradas e treino de fumaça na integração contínua (AV3) & A4 \\ \addlinespace
 		S5 & 10/05 a 23/05 & Modelo de risco discreto, regra vigente como segundo escorador (AV8) e \textit{gate} de promoção & A4, A5 \\ \addlinespace
 		S6 & 24/05 a 06/06 & Escore disparado por dados, monitoramento em dois tempos e reprodução da operação sobre o histórico (AV7) & A5 \\ \addlinespace
-		S7 & 07/06 a 20/06 & Consolidação de AV1, AV2, AV5 e AV6, com o revisor externo & A6 \\ \addlinespace
+		S7 & 07/06 a 20/06 & Consolidação de AV1, AV2, AV5 e AV6, com o revisor que não é autor & A6 \\ \addlinespace
 		S8 & 21/06 a 04/07 & Redação dos resultados e da discussão e entrega à banca & A7 \\ \addlinespace
 		S9 & 05/07 a 16/07 & Revisão final e defesa & A7 \\
 		\bottomrule
@@ -70,7 +70,8 @@ Parte do cronograma depende de fatores fora do controle dos autores. A Tabela~\r
 		O MCID não define $h$ e $k$ até a \textit{sprint} S1 & Adotar os valores padrão (Seção~\ref{sec:decisoes-abertas}), registrá-los em ADR e relatar a sensibilidade a $h$ e a uma faixa de $k$ \\ \addlinespace
 		Uma família da série legada não cumpre os critérios de aceite & A família fica fora do rótulo; a avaliação usa menos cortes temporais, e a exclusão é registrada \\ \addlinespace
 		Poucos eventos no FAR e no FDS & Modelo único para todas as modalidades, com a modalidade como feature, e métricas por modalidade com intervalo de confiança \\ \addlinespace
-		Revisor externo indisponível & Revisão cruzada pelos coorientadores, registrada como limitação \\ \addlinespace
+		Revisor que não é autor indisponível & Revisão por um pesquisador do LabLivre de fora da equipe do Gov Hub; na falta dele, revisão cruzada pelos coorientadores, registrada como limitação \\ \addlinespace
+		O revisor que não é autor reprova um critério (AV1, AV2 ou AV7) & Voltar à atividade 3 da DSR (Figura~\ref{fig:dsr}), corrigir a falha apontada, registrar a correção em ADR e reaplicar o critério; sem tempo para a correção, relatar a reprovação como resultado \\ \addlinespace
 		Indisponibilidade do servidor do MLflow ou do armazenamento de objetos no ambiente da plataforma & MLflow com armazenamento local em arquivo e remoto do DVC em disco, mantendo os mesmos identificadores de versão \\ \addlinespace
 		O histórico não guarda o valor vigente em $t$ de datas usadas pela regra (como a previsão de conclusão) & Usar o primeiro valor registrado, relatar a sensibilidade do resultado da regra a essa escolha e registrar o ponto como ameaça à validade (Seção~\ref{sec:regra-vigente}) \\ \addlinespace
 		Indisponibilidade dos dados ou do ambiente de homologação do MCID durante o TCC2 & Desenvolver no ambiente local da plataforma sobre uma extração congelada das tabelas prata, com a data do corte registrada, e reexecutar no ambiente do MCID quando ele voltar \\
