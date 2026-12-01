@@ -77,7 +77,7 @@ Status: ✅ rascunho pronto · 🟡 rascunho com pendências · ⬜ depende de t
 ## 3. Sprints
 
 Scrum adaptado, com sprints de 2 semanas (decisão 0011).
-- **PO:** ponto focal do MCID (a confirmar).
+- **PO:** ponto focal técnico da SNH (MCID).
 - **Time:** a dupla.
 - **Stakeholders:** orientador e coorientadores.
 - **Backlog:** Issues + GitHub Project neste repositório.
