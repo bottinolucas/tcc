@@ -52,7 +52,7 @@ Status: ✅ rascunho pronto · 🟡 rascunho com pendências · ⬜ depende de t
 | E15 | Ref. 2.4: LLM reduzida a dois parágrafos (decisão 0013) | `referencial.tex` | ✅ | — |
 | E21 | Ref. 2.5.6: sobrevivência em tempo discreto (figura pessoa-período) | `referencial.tex` | ✅ | — |
 | E6 | Ref. 2.6: ML no setor público | `referencial.tex` | 🟡 | Ampliar depois da busca de E7 |
-| E7 | Ref. 2.7: trabalhos relacionados (+ Amou Najafabadi 2024, Databricks 2023) e protocolo da busca | `referencial.tex` | 🟡 | Executar a busca estruturada e registrar contagens (T1) |
+| E7 | Ref. 2.7: trabalhos relacionados (+ Amou Najafabadi 2024, Databricks 2023) e protocolo da busca | `referencial.tex` | ✅ | Busca estruturada adiada para a S1 do TCC2 (texto já atualizado) |
 | E8, E18 | Metodologia: DSR (figura), demonstração por reprodução sobre o histórico, AV1–AV8 com condição de atendimento, quadro Objetivos × Evidências, Scrum condensado | `metodologia.tex` | ✅ | Nome do revisor externo |
 | E9, E16, E17 | Proposta: requisitos, arquitetura, reprodutibilidade e rastreabilidade, operação (figura), LLM curta | `proposta.tex` | ✅ | — |
 | E10 | Proposta: instanciação (sobrevivência, período rotulado, regra vigente no mês t, Tabela 10 com estado) | `proposta.tex` | ✅ | Decisões do MCID (h, k, retomada, usuário) ou valores padrão |

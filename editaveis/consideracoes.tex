@@ -13,12 +13,12 @@ No TCC1 foram concluídas a identificação do problema, a definição dos requi
 
 \section{Próximos passos}
 
-O TCC1 termina com duas \textit{sprints}, até a entrega em dezembro de 2026. Da primeira (T1, de 16 a 29 de novembro), já estão neste texto o desempenho da regra vigente no período SFTP (Tabela~\ref{tab:regra-historico}), as respostas às perguntas 1 a 3 da análise exploratória e a Tabela~\ref{tab:levantamento}. Faltam a busca estruturada de trabalhos relacionados e a revisão do ADR 0001 e da documentação do ciclo de vida, seguida da integração dos dois ao repositório da plataforma. A segunda (T2, de 30 de novembro a 13 de dezembro) incorpora esses resultados ao texto e passa pela revisão dos orientadores.
+Depois da \textit{Sprint} 0, o TCC1 teve mais duas \textit{sprints}. Da primeira (T1, de 16 a 29 de novembro) vieram o desempenho da regra vigente no período SFTP (Tabela~\ref{tab:regra-historico}), as respostas às perguntas 1 a 3 da análise exploratória e a Tabela~\ref{tab:levantamento}. A segunda (T2, de 30 de novembro a 13 de dezembro) incorpora esses resultados ao texto, passa pela revisão dos orientadores e conclui a revisão do ADR 0001 e da documentação do ciclo de vida, seguida da integração dos dois ao repositório da plataforma. A busca estruturada de trabalhos relacionados (Seção~\ref{sec:relacionados}), prevista para a T1, passou para a primeira \textit{sprint} do TCC2.
 
 Para o TCC2, estão previstas as seguintes atividades:
 
 \begin{enumerate}
-	\item[A1] Concluir a análise exploratória (perguntas 4 a 7) e fechar as decisões sobre horizonte, capacidade, retomada e usuário do alerta, ou registrar os valores padrão;
+	\item[A1] Executar a busca estruturada de trabalhos relacionados, concluir a análise exploratória (perguntas 4 a 7) e fechar as decisões sobre horizonte, capacidade, retomada e usuário do alerta, ou registrar os valores padrão;
 	\item[A2] Aplicar os critérios de aceite às famílias da série legada e calcular a regra vigente no período rotulado completo, no agregado e por subgrupo, e a linha de base de Kaplan-Meier do Rural;
 	\item[A3] Implementar na camada de transformação o painel e o rótulo de sobrevivência (camada prata) e as features \textit{as of} $t$ (camada ouro), com testes de vazamento e injeção proposital (AV4);
 	\item[A4] Implementar o export de datasets versionados com o DVC, a validação na leitura, o treino das linhas de base e do modelo de risco discreto e o registro dos experimentos no MLflow, com treino de fumaça na integração contínua (AV3);
@@ -42,7 +42,7 @@ O TCC2 ocorre no semestre 2027.1, de 15 de março a 16 de julho de 2027, o que c
 		\toprule
 		\textbf{\textit{Sprint}} & \textbf{Período} & \textbf{Meta} & \textbf{Atividades} \\
 		\midrule
-		S1 & 15/03 a 28/03 & Responder às perguntas 4 e 5 da EDA e fechar $h$ e $k$ com o MCID, ou registrar os valores padrão & A1 \\ \addlinespace
+		S1 & 15/03 a 28/03 & Executar a busca estruturada de trabalhos relacionados, responder às perguntas 4 e 5 da EDA e fechar $h$ e $k$ com o MCID, ou registrar os valores padrão & A1 \\ \addlinespace
 		S2 & 29/03 a 11/04 & Responder às perguntas 6 e 7 da EDA, decidir quais famílias legadas entram no rótulo e calcular a regra vigente por subgrupo e a linha de base de Kaplan-Meier do Rural & A1, A2 \\ \addlinespace
 		S3 & 12/04 a 25/04 & Painel e rótulo de sobrevivência na camada prata e features \textit{as of} $t$ na camada ouro, com testes de vazamento (AV4) & A3 \\ \addlinespace
 		S4 & 26/04 a 09/05 & Export versionado, validação na leitura, linhas de base registradas e treino de fumaça na integração contínua (AV3) & A4 \\ \addlinespace
